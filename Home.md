@@ -39,3 +39,5 @@ mk e
 ```
 in the `/uvic` directory.
 
+------------
+The original of this wiki page was created by [Schmitty Thompson](https://github.com/sb-thompson).
