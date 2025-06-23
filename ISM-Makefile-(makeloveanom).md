@@ -1,0 +1,1 @@
+The ISM makefile contains flags that create the ice model executable.
