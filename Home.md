@@ -22,7 +22,7 @@ cp /home/mortense/models/fully_coupled/restart_files/restart_8501p ~/model_direc
 
 When performing a coupled run, you need to make sure that your ice model executable (`sheet_loveanom.exe`) which actually runs the model is up to date. If the ice model hasn't been modified (either in the `makeloveanom` instructions or in the model code itself), you are good to go. 
 
-If you have modified either `makeloveanom` or the model files (in our template, found in `/Code_em021623`), you need to recompile the ice model. Once you have made all of your changes, run:
+If you have modified either [`makeloveanom`](https://github.com/andreasschmittner/OESM/wiki/ISM-Makefile-(makeloveanom)) or the model files (in our template, found in `/Code_em021623`), you need to recompile the ice model. Once you have made all of your changes, run:
 
 ```sh
 gmake -f makeloveanom
