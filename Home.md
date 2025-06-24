@@ -28,7 +28,7 @@ cd pim
 gmake -f make_ais
 ```
 
-which will create a new ais.exe in the `/ais` directory unless there are compilation errors. If there are compilation errors you'll need to fix those before recompiling. It is good practice to check if the executable was created e.g. using `ls -ltr ais`.
+which will create a new ais.exe in the `/ais` directory unless there are compilation errors. If there are compilation errors you'll need to fix those before recompiling. It is good practice to check if the executable was created e.g. using `ls -ltr ais` (ais.exe should have a current date and time).
 
 ## ESM
 
