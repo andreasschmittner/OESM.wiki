@@ -7,4 +7,6 @@ The ISM makefile contains flags that create the ice model executable. If a value
 | -DENHANCESHELF=0.7 | flow coefficient as above but for SSA (stretching), which is the dominant mode of flow in the floating shelves| 1 |
 | -DLOVECLIP | needed for coupling | |
 | -DLOVEANOM | needed for coupling | |
+| -DRACANTOBS | use "observations" from RACMO model to drive ISM surface climate | | 
+| -DATMOSDTRACMO=2.4 | adjust RACMO temperatures by a constant value | 0 |
 
