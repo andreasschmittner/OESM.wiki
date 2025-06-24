@@ -1,4 +1,4 @@
-The ISM makefile contains flags that create the ice model executable.
+The ISM makefile contains flags that create the ice model executable. If a value different from the default is desired it needs to be included in the makefile.
 
 | FLAG        | Explanation | Default Value |
 | ----------- | ----------- | --------------|
