@@ -14,7 +14,6 @@ The coupled model needs two files to successfully restart, `restart.nc` (for UVi
 
 ```sh
 cp /home/mortense/models/fully_coupled/restart_files/rest.08500.01.01.nc ~/model_directory/uvic/data/restart.nc  
-cp /home/mortense/models/fully_coupled/restart_files/restart_8501p ~/model_directory/pim/ais/restart_8501p
 cp /home/mortense/models/fully_coupled/restart_files/restart_8501p ~/model_directory/pim/ais/restartin
 ```
 
