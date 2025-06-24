@@ -19,12 +19,11 @@ cp /home/mortense/models/fully_coupled/restart_files/restart_8501p ~/model_direc
 
 ## ISM
 
-When performing a coupled run, you need to make sure that your ice model executable (`ais.exe`) is up to date. If the ice model hasn't been modified (either in the `make_ais` instructions or in the model code itself), you are good to go. 
+When performing a coupled run, you need to make sure that your ice model executable (`ais.exe`) in `pim/ais` is up to date. If the ice model hasn't been modified (either in the `make_ais` instructions or in the model code itself), you are good to go. 
 
 However, if you have modified either [`make_ais`](https://github.com/andreasschmittner/OESM/wiki/ISM-Makefile-(make_ais)) or the code files (in our template, found in `/Code_em021623`), you need to recompile the ice model. Once you have made all of your changes, run:
 
 ```sh
-cd pim
 gmake -f make_ais
 ```
 
