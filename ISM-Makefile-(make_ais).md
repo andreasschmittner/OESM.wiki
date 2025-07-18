@@ -9,4 +9,7 @@ The ISM makefile contains flags that create the ice model executable. If a value
 | -DLOVEANOM | needed for coupling | |
 | -DRACANTOBS | use "observations" from RACMO model to drive ISM surface climate | | 
 | -DATMOSDTRACMO=2.4 | adjust RACMO temperatures by a constant value | 0 |
+| -DNOLHSCROSS | no effect of SSA stretching stresses on driving stress (can be turned on to increase stability) | |
+| -DNOSOFTCROSS | no strain-softening interactions between SSA and SIA (can be turned on to increase stability) | |
+
 
