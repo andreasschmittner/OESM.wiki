@@ -22,6 +22,12 @@ gunzip Data.tar.gz
 tar -x Data.tar
 ```
 
+Link data files to ice model
+```
+cd pim
+ln -s ../Data/Data_* .
+```
+
 ## Create new run
 
 To start a new run, create a new directory by copying over a template folder (e.g. oesm_11_template022). The "11" denote input parameters to the coupler indicating that the coupling is fully two-way with ice sheet topography and freshwater fluxes provided to the climate model. "00" would indicate one-way coupling in which the ice model does not impact the climate model. 
@@ -41,12 +47,6 @@ cd /uvic/data
 gunzip restart.nc.gz  
 cd ../../pim/ais
 gunzip restartin.gz
-```
-
-Link data files to ice model
-```
-cd ..
-ln -s ../../Data/Data_* .
 ```
 
 ## ISM
