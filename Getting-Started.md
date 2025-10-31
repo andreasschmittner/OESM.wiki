@@ -40,6 +40,12 @@ cd ../../pim/ais
 gunzip restartin.gz
 ```
 
+Link data files to ice model
+```
+cd ..
+ln -s ../../Data/Data_* .
+```
+
 ## ISM
 
 When performing a coupled run, you need to make sure that your ice model executable (`ais.exe`) in `pim/ais` is up to date. If the ice model hasn't been modified (either in the `make_ais` instructions or in the model code itself), you are good to go. 
