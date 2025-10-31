@@ -13,13 +13,13 @@ git clone https://github.com/andreasschmittner/OESM.git
 
 ## Create new run
 
-To start a new run, create a new directory by copying over a template folder 
+To start a new run, create a new directory by copying over a template folder (e.g. oesm_11_template022). The "11" indicates the coupling is fully two-way with ice sheet topography and freshwater fluxes provided to the climate model. "00" would indicate one-way coupling in which the ice model does not impact the climate model. 
 ```
 cd OESM
 cp -r oesm_11_template022 my_oesm_run
 cd my_oesm_run
 ```
-(e.g. [oesm_11_template022](https://github.com/andreasschmittner/OESM/tree/main/oesm_11_template022). The template contains all of the ESM code in the */uvic* folder and the ISM in the */pim* folder. We recommend to copy a template instead of a model which has already been run, since a folder with a completed model run will contain ~100s of GB of output files, which you would need to remove before starting a new run.
+The template contains all of the ESM code in the */uvic* folder and the ISM in the */pim* folder. We recommend to copy a template instead of a model which has already been run, since a folder with a completed model run will contain ~100s of GB of output files, which you would need to remove before starting a new run.
 
 When you create a run, or restart an existing run, you need to reset the restart files. Restart files are snapshots of the ESM and ISM which provide the initial conditions. These files are created at the end of a model run, and can be used to either continue that run (no copying needed) or to start an entirely new run from an existing benchmark. 
 
