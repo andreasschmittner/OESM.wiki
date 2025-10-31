@@ -4,19 +4,25 @@
 
 Here, we intended to guide users through basic model set-up, editing the parameters for a run, and an overview of the internal workings of the Earth System Model (ESM), the Ice Sheet Model (ISM), and coupler.
 
-## Clone OESM
+## Download Code and Input Data
 
 Start with cloning OESM:
 ```sh
 git clone https://github.com/andreasschmittner/OESM.git
+cd OESM
 ```
-The ice sheet model needs data files that need to be downloaded from elsewhere (TBD).
+Download input data required by the ice sheet model [here](https://zenodo.org/records/17497074).
+
+unzip and untar
+```
+gunzip [Data.tar.gz](https://zenodo.org/records/17497074/files/Data.tar.gz?download=1)
+
+```
 
 ## Create new run
 
 To start a new run, create a new directory by copying over a template folder (e.g. oesm_11_template022). The "11" denote input parameters to the coupler indicating that the coupling is fully two-way with ice sheet topography and freshwater fluxes provided to the climate model. "00" would indicate one-way coupling in which the ice model does not impact the climate model. 
 ```
-cd OESM
 cp -r oesm_11_template022 my_first_oesm_run
 cd my_first_oesm_run
 ```
