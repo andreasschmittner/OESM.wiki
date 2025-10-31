@@ -26,6 +26,7 @@ Link data files to ice model
 ```
 cd oesm_11_template022/pim
 ln -s ../../Data/Data_* .
+cd ../..
 ```
 
 ## Create new run
