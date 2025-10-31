@@ -10,10 +10,12 @@ To start a new run, create a new directory by copying over a template folder (e.
 
 When you create a run, or restart an existing run, you need to reset the restart files. Restart files are snapshots of the ESM and ISM which provide the initial conditions. These files are created at the end of a model run, and can be used to either continue that run (no copying needed) or to start an entirely new run from an existing benchmark. 
 
-The coupled model needs two files to successfully restart, `restart.nc` (for UVic), and `restartin` (for the ISM). `restart.nc` sets the initial conditions for UVic, while `restartin` sets the initial conditions for the ISM. Some example code for resetting the restart files is:
+The coupled model needs two files to successfully restart, `restart.nc` (for UVic), and `restartin` (for the ISM). `restart.nc` sets the initial conditions for UVic, while `restartin` sets the initial conditions for the ISM. 
 
+A UVic restart file is provided in uvic/data, but it needs to be unzipped since it exceeds github file size limits.
 ```sh
-cp /home/mortense/models/fully_coupled/restart_files/rest.08500.01.01.nc ~/model_directory/uvic/data/restart.nc  
+cd /uvic/data
+gunzip restart.nc.gz  
 cp /home/mortense/models/fully_coupled/restart_files/restart_8501p ~/model_directory/pim/ais/restartin
 ```
 
