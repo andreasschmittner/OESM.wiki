@@ -10,6 +10,7 @@ Start with cloning OESM:
 ```sh
 git clone https://github.com/andreasschmittner/OESM.git
 ```
+The ice sheet model needs data files that need to be downloaded from elsewhere (TBD).
 
 ## Create new run
 
