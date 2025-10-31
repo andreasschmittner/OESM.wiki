@@ -8,7 +8,7 @@ Here, we intended to guide users through basic model set-up, editing the paramet
 
 To start a new run, create a new directory by copying over a template folder (e.g. [oesm_11_template022](https://github.com/andreasschmittner/OESM/tree/main/oesm_11_template022). The template contains all of the ESM code in the */uvic* folder and the ISM in the */pim* folder. We recommend to copy a template instead of a model which has already been run, since a folder with a completed model run will contain ~100s of GB of output files, which you would need to remove before starting a new run.
 
-When you create a run, or restart an existing run, you need to reset the restart files. Restart files are snapshots of the ESM and ISM which give the coupled model the conditions to start the run on. These files are created at the end of a model run, and can be used to either continue that run (no copying needed) or to start an entirely new run from an existing benchmark. 
+When you create a run, or restart an existing run, you need to reset the restart files. Restart files are snapshots of the ESM and ISM which provide the initial conditions. These files are created at the end of a model run, and can be used to either continue that run (no copying needed) or to start an entirely new run from an existing benchmark. 
 
 The coupled model needs two files to successfully restart, `restart.nc` (for UVic), and `restartin` (for the ISM). `restart.nc` sets the initial conditions for UVic, while `restartin` sets the initial conditions for the ISM. Some example code for resetting the restart files is:
 
