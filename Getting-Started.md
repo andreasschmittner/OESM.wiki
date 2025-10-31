@@ -19,13 +19,13 @@ wget https://zenodo.org/records/17497074/files/Data.tar.gz
 unzip and untar
 ```
 gunzip Data.tar.gz
-tar -x Data.tar
+tar -xvf Data.tar
 ```
 
 Link data files to ice model
 ```
-cd pim
-ln -s ../Data/Data_* .
+cd oesm_11_template022/pim
+ln -s ../../Data/Data_* .
 ```
 
 ## Create new run
