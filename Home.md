@@ -25,7 +25,7 @@ When you create a run, or restart an existing run, you need to reset the restart
 
 The coupled model needs two files to successfully restart, `restart.nc` (for UVic), and `restartin` (for the ISM). `restart.nc` sets the initial conditions for UVic, while `restartin` sets the initial conditions for the ISM. 
 
-The restart files needs to be unzipped since they exceeds github file size limits.
+The restart files needs to be unzipped since they exceed github file size limits.
 ```sh
 cd /uvic/data
 gunzip restart.nc.gz  
