@@ -15,7 +15,7 @@ Download input data required by the ice sheet model [here](https://zenodo.org/re
 
 unzip and untar
 ```
-gunzip [Data.tar.gz](https://zenodo.org/records/17497074/files/Data.tar.gz?download=1)
+gunzip Data.tar.gz
 
 ```
 
