@@ -4,12 +4,14 @@
 
 Here, we intended to guide users through basic model set-up, editing the parameters for a run, and an overview of the internal workings of the Earth System Model (ESM), the Ice Sheet Model (ISM), and coupler.
 
-## Create new run
+## Clone OESM
 
 Start with cloning OESM:
 ```sh
 git clone https://github.com/andreasschmittner/OESM.git
 ```
+
+## Create new run
 
 To start a new run, create a new directory by copying over a template folder (e.g. [oesm_11_template022](https://github.com/andreasschmittner/OESM/tree/main/oesm_11_template022). The template contains all of the ESM code in the */uvic* folder and the ISM in the */pim* folder. We recommend to copy a template instead of a model which has already been run, since a folder with a completed model run will contain ~100s of GB of output files, which you would need to remove before starting a new run.
 
