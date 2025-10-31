@@ -11,7 +11,10 @@ Start with cloning OESM:
 git clone https://github.com/andreasschmittner/OESM.git
 cd OESM
 ```
-Download input data required by the ice sheet model [here](https://zenodo.org/records/17497074).
+Download [input data](https://zenodo.org/records/17497074) required by the ice sheet model.
+```
+wget https://zenodo.org/records/17497074/files/Data.tar.gz
+```
 
 unzip and untar
 ```
