@@ -6,7 +6,7 @@ Here, we intended to guide users through basic model set-up, editing the paramet
 
 ## Create new run
 
-To start a new run, create a new directory by copying over a template folder (ex: *uvic-pim_11_atmC_template*). The template contains all of the ESM code in the */uvic* folder and the ISM in the */pim* folder. It's recommended to copy a template instead of a model which has already been run, since a folder with a completed model run with contain ~100's of GB of output files, which you would need to remove before starting a new run.
+To start a new run, create a new directory by copying over a template folder (ex: *uvic-pim_11_atmC_template*). The template contains all of the ESM code in the */uvic* folder and the ISM in the */pim* folder. We recommend to copy a template instead of a model which has already been run, since a folder with a completed model run will contain ~100s of GB of output files, which you would need to remove before starting a new run.
 
 When you create a run, or restart an existing run, you need to reset the restart files. Restart files are snapshots of the ESM and ISM which give the coupled model the conditions to start the run on. These files are created at the end of a model run, and can be used to either continue that run (no copying needed) or to start an entirely new run from an existing benchmark. 
 
