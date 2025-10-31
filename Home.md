@@ -13,17 +13,24 @@ git clone https://github.com/andreasschmittner/OESM.git
 
 ## Create new run
 
-To start a new run, create a new directory by copying over a template folder (e.g. [oesm_11_template022](https://github.com/andreasschmittner/OESM/tree/main/oesm_11_template022). The template contains all of the ESM code in the */uvic* folder and the ISM in the */pim* folder. We recommend to copy a template instead of a model which has already been run, since a folder with a completed model run will contain ~100s of GB of output files, which you would need to remove before starting a new run.
+To start a new run, create a new directory by copying over a template folder 
+```
+cd OESM
+cp -r oesm_11_template022 my_oesm_run
+cd my_oesm_run
+```
+(e.g. [oesm_11_template022](https://github.com/andreasschmittner/OESM/tree/main/oesm_11_template022). The template contains all of the ESM code in the */uvic* folder and the ISM in the */pim* folder. We recommend to copy a template instead of a model which has already been run, since a folder with a completed model run will contain ~100s of GB of output files, which you would need to remove before starting a new run.
 
 When you create a run, or restart an existing run, you need to reset the restart files. Restart files are snapshots of the ESM and ISM which provide the initial conditions. These files are created at the end of a model run, and can be used to either continue that run (no copying needed) or to start an entirely new run from an existing benchmark. 
 
 The coupled model needs two files to successfully restart, `restart.nc` (for UVic), and `restartin` (for the ISM). `restart.nc` sets the initial conditions for UVic, while `restartin` sets the initial conditions for the ISM. 
 
-A UVic restart file is provided in uvic/data, but it needs to be unzipped since it exceeds github file size limits.
+The restart files needs to be unzipped since they exceeds github file size limits.
 ```sh
 cd /uvic/data
 gunzip restart.nc.gz  
-cp /home/mortense/models/fully_coupled/restart_files/restart_8501p ~/model_directory/pim/ais/restartin
+cd ../../pim/ais
+gunzip restartin.gz
 ```
 
 ## ISM
